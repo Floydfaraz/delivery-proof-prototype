@@ -1,3 +1,5 @@
+Live demo: https://YOUR-PRODUCTION-URL (web preview; photos last only for the current session. Use Expo Go for the full flow with persistence.)
+
 # Delivery Proof Prototype (MOB-014)
 
 A standalone Expo / React Native prototype for recording mock delivery status with a local photo preview. All data is fictional and stored on the device.
